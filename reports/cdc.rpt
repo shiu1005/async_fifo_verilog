@@ -1,0 +1,37 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Wed Dec  9 14:44:55 2026
+| Host         : [REDACTED] running 64-bit major release  (build 9200)
+| Command      : report_cdc -details -file cdc.rpt
+| Design       : async_fifo
+| Device       : 7a35t-cpg236
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+CDC Report
+
+ID     Severity  Count  Description
+-----  --------  -----  ----------------------------------------------
+CDC-3  Info          2  1-bit synchronized with ASYNC_REG property
+CDC-6  Warning       2  Multi-bit synchronized with ASYNC_REG property
+
+Source Clock: wclk
+Destination Clock: rclk
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                     Depth  Exception                Source (From)                Destination (To)
+---  -----  --------  ----------------------------------------------  -----  -----------------------  ---------------------------  ------------------------------
+  1  CDC-6  Warning   Multi-bit synchronized with ASYNC_REG property      2  Max Delay Datapath Only  u_wptr_full/wptr_reg[3:0]/C  u_sync_w2r/rq1_wptr_reg[3:0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property          2  Max Delay Datapath Only  u_wptr_full/wbin_reg[4]/C    u_sync_w2r/rq1_wptr_reg[4]/D
+
+Source Clock: rclk
+Destination Clock: wclk
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                     Depth  Exception                Source (From)                 Destination (To)
+---  -----  --------  ----------------------------------------------  -----  -----------------------  ----------------------------  ------------------------------
+  1  CDC-6  Warning   Multi-bit synchronized with ASYNC_REG property      2  Max Delay Datapath Only  u_rptr_empty/rptr_reg[3:0]/C  u_sync_r2w/wq1_rptr_reg[3:0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property          2  Max Delay Datapath Only  u_rptr_empty/rbin_reg[4]/C    u_sync_r2w/wq1_rptr_reg[4]/D
+

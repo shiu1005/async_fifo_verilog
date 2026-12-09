@@ -1,0 +1,24 @@
+# Reproducible Vivado build outputs (keep curated reports/ and waveforms/)
+/build/
+/.Xil/
+
+# Vivado logs, journals and temporary artifacts
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+*.dcp
+*.bit
+*.xpr
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+.Xil/
+
+# Editor and OS temporary files
+.vscode/
+Thumbs.db
+.DS_Store
